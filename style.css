@@ -306,3 +306,101 @@ a { color: inherit; text-decoration: none; }
   .fx--emoji { font-size: 2.6rem; }
 }
 .proj > .shot--full { width: 100%; }
+
+/* =========================================================
+   CUTE THEME · pink & yellow (overrides)
+   ========================================================= */
+:root {
+  --bg: #fff0f5;
+  --card: #fffaf2;
+  --ink: #3b1f2f;
+  --muted: #7a5a6a;
+  --lime: #ffd23f;
+  --lime-dark: #f2a900;
+  --blue: #ff5c9d;
+  --pink-d: #e0407f;
+  --display: "Bagel Fat One", "Fredoka", sans-serif;
+  --radius: 44px;
+}
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle, rgba(255, 92, 157, .35) 1.3px, transparent 1.8px),
+    linear-gradient(rgba(255, 92, 157, .09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 92, 157, .09) 1px, transparent 1px);
+}
+body::before { background: radial-gradient(ellipse at 20% 0%, rgba(255, 210, 63, .28), transparent 50%), radial-gradient(ellipse at 90% 100%, rgba(255, 92, 157, .14), transparent 55%); }
+
+/* big type → bubbly pink */
+.tex {
+  letter-spacing: .01em; line-height: 1;
+  background: linear-gradient(180deg, #ff9cc6 0%, #ff5c9d 55%, #e9437f 100%);
+  -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)
+          drop-shadow(0 6px 0 #ffd23f) drop-shadow(0 12px 14px rgba(224, 64, 127, .3));
+}
+.tex--light { background: linear-gradient(180deg, #fff, #fff3c4); -webkit-background-clip: text; background-clip: text; filter: none; }
+.cover__box { background: linear-gradient(160deg, #ff7eb3, #ff4f93); border-radius: 28px; padding: .06em .16em .02em; box-shadow: 0 10px 0 #ffd23f, 0 24px 30px -12px rgba(224, 64, 127, .5); transform: rotate(-2deg); margin-right: .05em; }
+.cover__title .tex { line-height: 1; }
+.badge-2026 { font-family: "Fredoka", sans-serif; font-weight: 700; color: var(--ink); border: 3px solid #fff; border-radius: 999px; padding: .3em .9em; background: linear-gradient(180deg, #ffe680, #ffd23f 60%, #f6b800); box-shadow: 0 6px 0 #e0407f, 0 14px 20px -8px rgba(0, 0, 0, .3); }
+.dashed { border-color: #ff5c9d; color: #e0407f; border-radius: 999px; background: #fff; font-weight: 600; }
+.cover__by { color: var(--muted); }
+.cover__by strong { color: #e0407f; }
+.deco { position: absolute; z-index: 2; pointer-events: none; font-size: 2.6rem; }
+.deco--1 { left: 10%; top: 22%; color: #ff5c9d; }
+.deco--2 { right: 12%; top: 18%; color: #ffd23f; font-size: 3.2rem; text-shadow: 0 2px 0 #e0a800; }
+.deco--3 { left: 16%; bottom: 20%; color: #ffd23f; font-size: 3rem; }
+.deco--4 { right: 18%; bottom: 24%; color: #ff9cc6; }
+.deco--5 { right: 6%; top: 52%; color: #ff5c9d; font-size: 1.8rem; }
+
+/* nav */
+.nav { background: rgba(255, 92, 157, .95); box-shadow: 0 10px 0 -4px #ffd23f, 0 16px 30px -10px rgba(224, 64, 127, .5); }
+.nav__logo span { color: #ffd23f; }
+.nav__links a:hover { background: #ffd23f; color: var(--ink); }
+
+/* cards */
+.card { border-color: #fff; box-shadow: 0 0 0 3px #ffc2da, 0 30px 60px -30px rgba(224, 64, 127, .45); }
+.about__name, .proj__info h3, .about__me h3, .contact h3 { color: var(--ink); }
+.about__name { color: #ff4f93; }
+.hello { color: #e0a800; font-family: "Fredoka", sans-serif; }
+.list li::before { content: "♥"; color: #ff5c9d; font-size: .7rem; top: .2rem; }
+.tape { background: repeating-linear-gradient(45deg, rgba(255, 210, 63, .9) 0 10px, rgba(255, 255, 255, .9) 10px 20px); }
+.taped { border-radius: 6px; }
+.icon3d { border: 3px solid #fff; }
+.contact a:hover { color: #e0407f; }
+
+/* tags */
+.tag { border-radius: 999px; padding: .4rem 1.1rem; }
+.tag--blue { background: #ff5c9d; color: #fff; box-shadow: 0 3px 0 #e0407f; }
+.tag--lime { background: #ffd23f; color: var(--ink); box-shadow: 0 3px 0 #e0a800; }
+.swatches i { border-radius: 50%; border: 3px solid #fff; box-shadow: 0 4px 10px -4px rgba(0, 0, 0, .3); }
+
+/* chapter titles */
+.mega { margin-top: 1rem; }
+.globe { background: radial-gradient(circle at 35% 30%, #fff1a8, #ffd23f 55%, #f2a900); border: 3px solid #fff; box-shadow: 0 5px 0 #e0407f, 0 12px 18px -6px rgba(0, 0, 0, .3); }
+
+/* phones → pastel pink frames */
+.phone { background: #ffd1e3; box-shadow: 0 0 0 2px #ffb3d0, 0 30px 45px -22px rgba(224, 64, 127, .55); }
+.phone::before { background: #ffd1e3; }
+.kvbig, .post { box-shadow: 0 0 0 3px #ffe3ef, 0 22px 36px -20px rgba(224, 64, 127, .55); }
+.post { border-radius: 16px; }
+.shot, .render { border-radius: 24px; box-shadow: 0 0 0 4px #fff, 0 22px 40px -22px rgba(224, 64, 127, .55); }
+.carousel__btn { color: #ff5c9d; }
+.divider { background: repeating-linear-gradient(90deg, #ffb3d0 0 10px, transparent 10px 18px); }
+
+/* floating reactions → pink + yellow */
+.fx--like { background: radial-gradient(circle at 30% 25%, #fff1a8, #ffd23f 55%, #e9a400); box-shadow: inset 0 -6px 10px rgba(0, 0, 0, .15), 0 14px 22px -8px rgba(200, 140, 0, .6); }
+.fx--heart { background: radial-gradient(circle at 32% 28%, #ffc0da, #ff5c9d 55%, #c22a68); box-shadow: inset 0 -6px 10px rgba(0, 0, 0, .2), 0 14px 22px -8px rgba(224, 64, 127, .7); }
+
+/* 3D cube + end */
+.cube div { border-color: #ff5c9d; background: rgba(255, 210, 63, .35); }
+.btn { background: #ffd23f; color: var(--ink); border-color: #ff5c9d; box-shadow: 4px 4px 0 #ff5c9d; font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 1.1rem; }
+.btn:hover { box-shadow: 6px 6px 0 #ff5c9d; }
+.thanks p { color: var(--muted); }
+.foot { border-top: 2px dashed #ffb3d0; color: var(--muted); }
+.foot a b { color: #e0407f; }
+.lightbox { background: rgba(59, 31, 47, .9); }
+::selection { background: #ffd23f; color: var(--ink); }
+@media (max-width: 600px) { .deco { font-size: 1.8rem; } .deco--2 { font-size: 2.2rem; } }
+.cover__title { font-size: clamp(3.2rem, 12vw, 12rem); }
+.mega { font-size: clamp(2.6rem, 9vw, 8rem); }
