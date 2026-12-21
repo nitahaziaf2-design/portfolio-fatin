@@ -24,4 +24,4 @@ Settings → Pages → Source: *Deploy from a branch* → pilih branch & folder 
 ## Perlu dikemas kini
 
 - Email, LinkedIn & Behance dalam bahagian **Contact** (`index.html`, cari `TODO`).
-- Bahagian **04 3D Modelling** masih "coming soon" kerana draft belum ada kerja 3D.
+- Gambar asal (resolusi penuh) disimpan di luar repo; `assets/img/` guna versi dimampatkan.
