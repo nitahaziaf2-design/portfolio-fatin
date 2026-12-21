@@ -9,41 +9,12 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-// Custom cursor
-const cursor = document.querySelector('.cursor');
-window.addEventListener('mousemove', (e) => {
-  cursor.style.left = e.clientX + 'px';
-  cursor.style.top = e.clientY + 'px';
-});
-document.querySelectorAll('a, [data-lightbox], .strip').forEach((el) => {
-  el.addEventListener('mouseenter', () => cursor.classList.add('big'));
-  el.addEventListener('mouseleave', () => cursor.classList.remove('big'));
-});
-
-// Index hover preview
-const preview = document.querySelector('.index__preview');
-document.querySelectorAll('.index__list a').forEach((a) => {
-  a.addEventListener('mouseenter', () => { preview.src = a.dataset.img; preview.classList.add('on'); });
-  a.addEventListener('mouseleave', () => preview.classList.remove('on'));
-  a.addEventListener('mousemove', (e) => { preview.style.left = e.clientX + 'px'; preview.style.top = e.clientY + 'px'; });
-});
-
-// Drag to scroll strip
-document.querySelectorAll('[data-drag]').forEach((strip) => {
-  let down = false, startX = 0, startScroll = 0, moved = false;
-  strip.addEventListener('pointerdown', (e) => {
-    if (e.pointerType !== 'mouse') return;
-    down = true; moved = false; startX = e.clientX; startScroll = strip.scrollLeft;
-    strip.classList.add('dragging');
-  });
-  window.addEventListener('pointermove', (e) => {
-    if (!down) return;
-    const dx = e.clientX - startX;
-    if (Math.abs(dx) > 5) moved = true;
-    strip.scrollLeft = startScroll - dx;
-  });
-  window.addEventListener('pointerup', () => { down = false; strip.classList.remove('dragging'); });
-  strip.addEventListener('click', (e) => { if (moved) { e.stopPropagation(); e.preventDefault(); } }, true);
+// Carousels
+document.querySelectorAll('.carousel').forEach((c) => {
+  const track = c.querySelector('.carousel__track');
+  const step = () => track.clientWidth * 0.75;
+  c.querySelector('.prev').addEventListener('click', () => track.scrollBy({ left: -step() }));
+  c.querySelector('.next').addEventListener('click', () => track.scrollBy({ left: step() }));
 });
 
 // Lightbox
