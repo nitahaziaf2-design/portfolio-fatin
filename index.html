@@ -3,283 +3,249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Faizah Fatin — Graphic Designer Portfolio 2026</title>
-  <meta name="description" content="Portfolio of Faizah Fatin, a graphic designer from Malaysia. E-commerce, social media, branding and 3D." />
+  <title>Faizah Fatin — Graphic Design Portfolio 2026</title>
+  <meta name="description" content="Portfolio of Faizah Fatin, graphic designer from Malaysia. E-commerce, social media, branding and 3D." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Dancing+Script:wght@700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="cursor" aria-hidden="true"></div>
 
-  <!-- ============ NAV ============ -->
-  <header class="nav">
-    <a href="#top" class="nav__logo">Fatin<span>.</span></a>
-    <nav class="nav__links">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
-    </nav>
-    <a href="#contact" class="btn btn--small">Let's talk ✦</a>
-  </header>
-
-  <main id="top">
-
-    <!-- ============ HERO ============ -->
-    <section class="hero gingham">
-      <div class="hero__inner">
-        <p class="hero__eyebrow reveal"><span class="dot"></span> Graphic Designer · Malaysia · 2026</p>
-        <h1 class="hero__title">
-          <span class="script script--xl reveal">Portfolio</span>
-          <span class="hero__name reveal">Faizah <em>Fatin</em></span>
-        </h1>
-        <p class="hero__lead reveal">Turning ideas into meaningful visual experiences through design &amp; multimedia — from e-commerce campaigns to brand merch that people actually want to keep.</p>
-        <div class="hero__cta reveal">
-          <a href="#work" class="btn">See my work ↓</a>
-          <a href="#about" class="btn btn--ghost">Hey, who's this?</a>
-        </div>
-      </div>
-
-      <figure class="polaroid polaroid--hero tilt-r float" data-lightbox>
-        <img src="assets/img/camera-me.jpg" alt="Photo of Fatin" />
-        <figcaption>that's me! ♡</figcaption>
-      </figure>
-
-      <!-- stickers -->
-      <svg class="sticker sticker--star spin" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l13 31 33 3-25 22 8 33-29-18-29 18 8-33L4 38l33-3z"/></svg>
-      <svg class="sticker sticker--daisy float-slow" viewBox="0 0 100 100" aria-hidden="true">
-        <g fill="#fff"><ellipse cx="50" cy="20" rx="11" ry="20"/><ellipse cx="50" cy="80" rx="11" ry="20"/><ellipse cx="20" cy="50" rx="20" ry="11"/><ellipse cx="80" cy="50" rx="20" ry="11"/><ellipse cx="29" cy="29" rx="11" ry="20" transform="rotate(-45 29 29)"/><ellipse cx="71" cy="71" rx="11" ry="20" transform="rotate(-45 71 71)"/><ellipse cx="71" cy="29" rx="11" ry="20" transform="rotate(45 71 29)"/><ellipse cx="29" cy="71" rx="11" ry="20" transform="rotate(45 29 71)"/></g>
-        <circle cx="50" cy="50" r="14" fill="#F7C531"/>
-      </svg>
-      <svg class="sticker sticker--heart float" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 88S8 62 8 34C8 18 20 8 33 8c8 0 14 4 17 10 3-6 9-10 17-10 13 0 25 10 25 26 0 28-42 54-42 54z"/></svg>
-      <div class="sticker sticker--badge spin-slow" aria-hidden="true">
-        <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
-          <text><textPath href="#circ">still learning ✦ still creating ✦ still learning ✦ still creating ✦</textPath></text></svg>
-      </div>
-    </section>
-
-    <!-- ============ MARQUEE ============ -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>E-Commerce</span><i>✦</i><span>Key Visual</span><i>✦</i><span>Livestream</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>3D Modelling</span><i>✦</i>
-        <span>E-Commerce</span><i>✦</i><span>Key Visual</span><i>✦</i><span>Livestream</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>3D Modelling</span><i>✦</i>
-      </div>
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="top">
+    <div class="topbar">
+      <a href="#top" class="topbar__logo">Fatin<sup>©</sup></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="topbar__status"><i></i> Open for projects</span>
     </div>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="about section" id="about">
-      <div class="section__head reveal">
-        <span class="tag">About me</span>
-        <h2 class="h2">Hey, I'm <span class="circled">Fatin</span>!</h2>
-      </div>
+    <div class="hero__meta">
+      <span>Faizah Fatin</span>
+      <span>Graphic Designer</span>
+      <span>Malaysia</span>
+      <span>Vol. 2026</span>
+    </div>
+
+    <h1 class="hero__word" aria-label="Portfolio">
+      <span class="hero__line">PORT</span><span class="hero__line hero__line--r">FOLIO</span>
+    </h1>
+
+    <figure class="hero__photo">
+      <img src="assets/img/camera-me.jpg" alt="Faizah Fatin" />
+      <span class="hero__tape"></span>
+      <figcaption>hi, it's me!</figcaption>
+    </figure>
+
+    <div class="hero__bottom">
+      <p>Graphic designer turning ideas into <em>meaningful</em> visual experiences, from e-commerce campaigns to brand merch people actually keep.</p>
+      <a href="#work" class="round-btn">See<br />work ↓</a>
+    </div>
+
+    <div class="badge" aria-hidden="true">
+      <svg class="spin" viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" /></defs>
+        <text><textPath href="#c">STILL LEARNING ✦ STILL CREATING ✦ STILL LEARNING ✦ STILL CREATING ✦ </textPath></text></svg>
+      <span>✦</span>
+    </div>
+    <svg class="sticker sticker--daisy float" viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="#fff" stroke="#111" stroke-width="2"><ellipse cx="50" cy="20" rx="11" ry="20"/><ellipse cx="50" cy="80" rx="11" ry="20"/><ellipse cx="20" cy="50" rx="20" ry="11"/><ellipse cx="80" cy="50" rx="20" ry="11"/><ellipse cx="29" cy="29" rx="11" ry="20" transform="rotate(-45 29 29)"/><ellipse cx="71" cy="71" rx="11" ry="20" transform="rotate(-45 71 71)"/><ellipse cx="71" cy="29" rx="11" ry="20" transform="rotate(45 71 29)"/><ellipse cx="29" cy="71" rx="11" ry="20" transform="rotate(45 29 71)"/></g>
+      <circle cx="50" cy="50" r="14" fill="#FFC83D" stroke="#111" stroke-width="2"/>
+    </svg>
+    <svg class="sticker sticker--star float-2" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l13 31 33 3-25 22 8 33-29-18-29 18 8-33L4 38l33-3z"/></svg>
+  </header>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>E-COMMERCE</span><b>✦</b><span>KEY VISUAL</span><b>✦</b><span>LIVESTREAM</span><b>✦</b><span>SOCIAL MEDIA</span><b>✦</b><span>BRANDING</span><b>✦</b><span>3D MODELLING</span><b>✦</b>
+      <span>E-COMMERCE</span><b>✦</b><span>KEY VISUAL</span><b>✦</b><span>LIVESTREAM</span><b>✦</b><span>SOCIAL MEDIA</span><b>✦</b><span>BRANDING</span><b>✦</b><span>3D MODELLING</span><b>✦</b>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+      <p class="label">( About )</p>
+      <h2 class="mega reveal">HEY, I'M <span class="hl">FATIN</span> <em class="serif">nice to meet you.</em></h2>
 
       <div class="about__grid">
-        <article class="notebook reveal">
-          <p class="hand">Hey, I'm <strong>Faizah Fatin</strong> — but you can call me Fatin.</p>
-          <p class="hand">I'm a Graphic Designer with a background in <mark>Computer Science (Graphics &amp; Multimedia)</mark> from Universiti Malaysia Pahang Al-Sultan Abdullah.</p>
-          <p class="hand">I enjoy turning ideas into meaningful visual experiences through design and multimedia. I'm passionate about bringing ideas to life through creativity, while continuously learning, growing and improving my skills.</p>
-          <p class="hand"><mark class="pink">Still learning, still creating</mark> and always finding ways to level up my creativity.</p>
-          <p class="hand">Glad you're here! Let's create something cool together. ♡</p>
-          <span class="tape tape--brown"></span>
-        </article>
+        <div class="about__photos">
+          <figure class="pol pol--a reveal" data-lightbox><img src="assets/img/grad-1.jpg" alt="Fatin at graduation" /><figcaption>class of 2024</figcaption></figure>
+          <figure class="pol pol--b reveal" data-lightbox><img src="assets/img/grad-2.jpg" alt="Fatin at graduation reading a newspaper" /><figcaption>breaking news: graduated!</figcaption></figure>
+        </div>
 
-        <div class="about__side">
-          <div class="about__photos">
-            <figure class="polaroid tilt-l reveal" data-lightbox><img src="assets/img/grad-1.jpg" alt="Fatin graduation photo" /><figcaption>class of 2024 🎓</figcaption></figure>
-            <figure class="polaroid tilt-r reveal" data-lightbox><img src="assets/img/grad-2.jpg" alt="Fatin graduation photo reading a newspaper" /><figcaption>breaking news: graduated!</figcaption></figure>
-          </div>
+        <div class="about__text reveal">
+          <p class="lead">I'm a <strong>Graphic Designer</strong> with a background in <span class="mark">Computer Science (Graphics &amp; Multimedia)</span> from UMPSA.</p>
+          <p>I enjoy turning ideas into meaningful visual experiences through design and multimedia. I'm passionate about bringing ideas to life through creativity, while continuously learning, growing and improving my skills.</p>
+          <p class="hand">Still learning, still creating, and always finding ways to level up my creativity ♡</p>
+
           <div class="edu">
-            <div class="sticky sticky--pink tilt-r reveal">
-              <span class="sticky__year">2020 — 2024</span>
-              <h3>Universiti Malaysia Pahang Al-Sultan Abdullah</h3>
-              <p>B.Sc. Computer Science (Graphics &amp; Multimedia)</p>
+            <div class="edu__row">
+              <span class="edu__year">2020—24</span>
+              <div><h3>Universiti Malaysia Pahang Al-Sultan Abdullah</h3><p>Computer Science (Graphics &amp; Multimedia)</p></div>
             </div>
-            <div class="sticky sticky--blue tilt-l reveal">
-              <span class="sticky__year">2018 — 2020</span>
-              <h3>Selangor Matriculation College</h3>
-              <p>Foundation studies</p>
+            <div class="edu__row">
+              <span class="edu__year">2018—20</span>
+              <div><h3>Selangor Matriculation College</h3><p>Matriculation</p></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ SKILLS + INDEX ============ -->
-    <section class="skills section grass" id="skills">
-      <div class="skills__grid">
-        <div class="receipt reveal">
-          <h3>INDEX</h3>
-          <div class="receipt__rule"></div>
-          <a href="#ecommerce"><span>01</span> E-Commerce <b>→</b></a>
-          <a href="#social"><span>02</span> Social Media <b>→</b></a>
-          <a href="#branding"><span>03</span> Graphic Design <b>→</b></a>
-          <a href="#3d"><span>04</span> 3D Modelling <b>→</b></a>
-          <div class="receipt__rule"></div>
-          <p class="receipt__total"><span>TOTAL</span><span>4 categories</span></p>
-          <div class="barcode"></div>
-          <p class="receipt__thanks">thank you for visiting ♡</p>
-        </div>
+    <!-- ================= INDEX + TOOLS ================= -->
+    <section class="index" id="work">
+      <div class="index__head">
+        <p class="label">( Index )</p>
+        <p class="index__count">04 categories · 20+ visuals</p>
+      </div>
+      <ol class="index__list">
+        <li><a href="#ecommerce" data-img="assets/img/kv-anessa.jpg"><span>01</span><b>E-Commerce</b><i>↘</i></a></li>
+        <li><a href="#social" data-img="assets/img/sm-post1.jpg"><span>02</span><b>Social Media</b><i>↘</i></a></li>
+        <li><a href="#branding" data-img="assets/img/br-clickasia-tote.jpg"><span>03</span><b>Graphic Design</b><i>↘</i></a></li>
+        <li><a href="#modelling" data-img="assets/img/kv-99.jpg"><span>04</span><b>3D Modelling</b><i>↘</i></a></li>
+      </ol>
+      <img class="index__preview" alt="" aria-hidden="true" />
 
-        <div class="basket reveal">
-          <span class="basket__label">Skill</span>
-          <div class="apps">
-            <div class="app app--ps"><span>Ps</span><small>Photoshop</small></div>
-            <div class="app app--ai"><span>Ai</span><small>Illustrator</small></div>
-            <div class="app app--ex"><span>A</span><small>Adobe Express</small></div>
-            <div class="app app--unity"><span>
-              <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M32 6l22 12.7v25.4L32 56.8 10 44.1V18.7L32 6zm0 7.2L18.4 21 32 28.9 45.6 21 32 13.2zM16 26v15.7l13.6 7.9V33.9L16 26zm32 0l-13.6 7.9v15.7L48 41.7V26z"/></svg>
-            </span><small>Unity</small></div>
-          </div>
-          <ul class="chips">
-            <li>Key visual</li><li>Layout</li><li>Typography</li><li>Brand consistency</li><li>Mockups</li><li>Livestream graphics</li><li>Merch design</li><li>3D</li>
-          </ul>
+      <div class="tools">
+        <p class="label">( Toolkit )</p>
+        <div class="tools__row">
+          <div class="tool tool--ps">Ps</div>
+          <div class="tool tool--ai">Ai</div>
+          <div class="tool tool--ex"><span>A</span></div>
+          <div class="tool tool--un"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M32 6l22 12.7v25.4L32 56.8 10 44.1V18.7L32 6zm0 7.2L18.4 21 32 28.9 45.6 21 32 13.2zM16 26v15.7l13.6 7.9V33.9L16 26zm32 0l-13.6 7.9v15.7L48 41.7V26z"/></svg></div>
+          <p class="tools__names">Photoshop, Illustrator,<br /><em class="serif">Adobe Express</em> &amp; Unity</p>
         </div>
       </div>
     </section>
 
-    <!-- ============ WORK ============ -->
-    <div id="work"></div>
-
-    <!-- 01 E-COMMERCE -->
-    <section class="work section stripes" id="ecommerce">
-      <div class="work__head reveal">
-        <span class="work__num">01</span>
-        <h2 class="script script--lg">E-Commerce</h2>
-        <div class="paper paper--torn">
-          <span class="pill-logo">Shopee · Lazada · TikTok Shop</span>
-          <p class="hand">Designed promotional visuals and digital marketing assets for e-commerce platforms, including Shopee, Lazada and TikTok Shop. Focused on creating eye-catching layouts, highlighting product benefits and promotions, and maintaining brand consistency to enhance the online shopping experience.</p>
-        </div>
+    <!-- ================= 01 E-COMMERCE ================= -->
+    <section class="chapter chapter--red" id="ecommerce">
+      <div class="chapter__head">
+        <span class="chapter__num">01</span>
+        <h2 class="chapter__title reveal">E&#8209;COMMERCE</h2>
+        <p class="chapter__intro reveal">Promotional visuals and digital marketing assets for <strong>Shopee, Lazada &amp; TikTok Shop</strong>. Eye-catching layouts, clear product benefits and promos, and brand consistency that makes online shopping feel good.</p>
       </div>
 
-      <!-- Landing page -->
-      <div class="sub">
-        <h3 class="sub__title reveal"><span class="cloud">Landing Page</span></h3>
+      <div class="block">
+        <div class="block__label"><span>01.1</span><h3>Landing Page</h3><em class="serif">store pages that sell</em></div>
         <div class="phones">
-          <div class="phone reveal" data-lightbox><img src="assets/img/lp-tealive.jpg" alt="Tealive Black Friday store landing page" /></div>
-          <div class="phone phone--up reveal" data-lightbox><img src="assets/img/lp-avon.jpg" alt="Avon The Scent of Victory store landing page" /></div>
-          <div class="phone reveal" data-lightbox><img src="assets/img/lp-lycocelle.jpg" alt="Lycocelle Payday Sale store landing page" /></div>
+          <div class="phone reveal" data-lightbox><img src="assets/img/lp-tealive.jpg" alt="Tealive Black Friday landing page" /></div>
+          <div class="phone phone--mid reveal" data-lightbox><img src="assets/img/lp-avon.jpg" alt="Avon The Scent of Victory landing page" /></div>
+          <div class="phone reveal" data-lightbox><img src="assets/img/lp-lycocelle.jpg" alt="Lycocelle Payday Sale landing page" /></div>
         </div>
       </div>
+    </section>
 
-      <!-- Key visual -->
-      <div class="sub">
-        <h3 class="sub__title reveal"><span class="cloud cloud--yellow">Key Visual</span></h3>
+    <section class="chapter chapter--butter">
+      <div class="block">
+        <div class="block__label"><span>01.2</span><h3>Key Visual</h3><em class="serif">one brand, one voice</em></div>
         <div class="kv">
-          <div class="kv__text paper paper--lime reveal">
-            <p>Developed creative key visuals that reflect each brand's identity, colour palette, typography and visual style into cohesive campaign designs.</p>
-            <p>Ensured that every visual element aligns with the brand's image.</p>
-            <span class="clip"></span>
-          </div>
-          <figure class="kv__feat polaroid tilt-r reveal" data-lightbox><img src="assets/img/kv-anessa-hero.jpg" alt="Anessa key visual" /></figure>
-          <figure class="kv__feat polaroid tilt-l reveal" data-lightbox><img src="assets/img/kv-lycocelle.jpg" alt="Lycocelle grand launch key visual" /></figure>
+          <figure class="kv__big reveal" data-lightbox><img src="assets/img/kv-anessa-hero.jpg" alt="Anessa key visual" /></figure>
+          <figure class="kv__big kv__big--2 reveal" data-lightbox><img src="assets/img/kv-lycocelle.jpg" alt="Lycocelle grand launch key visual" /></figure>
+          <p class="kv__text reveal">Key visuals that carry each brand's <em class="serif">identity, colour palette, typography</em> and visual style into one cohesive campaign, so every element feels on-brand.</p>
         </div>
-        <div class="kv__row">
-          <figure class="card reveal" data-lightbox><img src="assets/img/kv-anessa.jpg" alt="Anessa campaign visual" /><figcaption>Anessa</figcaption></figure>
-          <figure class="card reveal" data-lightbox><img src="assets/img/kv-haleon.jpg" alt="Haleon 7.7 sale visual" /><figcaption>Haleon 7.7</figcaption></figure>
-          <figure class="card reveal" data-lightbox><img src="assets/img/kv-bobs.jpg" alt="Bobs storewide sale visual" /><figcaption>Bobs</figcaption></figure>
-          <figure class="card reveal" data-lightbox><img src="assets/img/kv-mothers.jpg" alt="Mother's Day sale visual" /><figcaption>Mother's Day</figcaption></figure>
-          <figure class="card reveal" data-lightbox><img src="assets/img/kv-99.jpg" alt="9.9 Mega Sale visual" /><figcaption>9.9 Mega Sale</figcaption></figure>
+        <div class="strip" data-drag>
+          <figure data-lightbox><img src="assets/img/kv-anessa.jpg" alt="Anessa visual" /><figcaption>Anessa</figcaption></figure>
+          <figure data-lightbox><img src="assets/img/kv-haleon.jpg" alt="Haleon 7.7 visual" /><figcaption>Haleon · 7.7 Sale</figcaption></figure>
+          <figure data-lightbox><img src="assets/img/kv-bobs.jpg" alt="Bobs storewide visual" /><figcaption>Bobs · Storewide</figcaption></figure>
+          <figure data-lightbox><img src="assets/img/kv-mothers.jpg" alt="Mother's Day visual" /><figcaption>Mother's Day</figcaption></figure>
+          <figure data-lightbox><img src="assets/img/kv-99.jpg" alt="9.9 Mega Sale visual" /><figcaption>9.9 Mega Sale</figcaption></figure>
         </div>
       </div>
+    </section>
 
-      <!-- Livestream -->
-      <div class="sub live">
+    <section class="chapter chapter--pink">
+      <div class="block live">
+        <div class="live__copy">
+          <div class="block__label"><span>01.3</span><h3>Livestream</h3></div>
+          <p class="big-copy reveal">Backgrounds, stickers, overlays &amp; supporting graphics that make a live <em class="serif">feel like a show</em>, while staying true to each brand's identity and campaign theme.</p>
+        </div>
         <div class="live__imgs">
-          <figure class="live__img tilt-l reveal" data-lightbox><img src="assets/img/live-2.jpg" alt="Dr Dermis livestream layout" /></figure>
-          <figure class="live__img live__img--b tilt-r reveal" data-lightbox><img src="assets/img/live-1.jpg" alt="Bio-essence livestream layout" /></figure>
-        </div>
-        <div class="live__text reveal">
-          <h3 class="sub__title"><span class="cloud cloud--pink">Livestream</span></h3>
-          <div class="paper paper--white">
-            <span class="clip clip--pink"></span>
-            <p class="hand">Created livestream backgrounds, stickers, overlays and supporting graphics to enhance the livestream presentation while keeping the designs consistent with each brand's identity and campaign theme.</p>
-          </div>
+          <div class="phone phone--pink tilt-l reveal" data-lightbox><img src="assets/img/live-2.jpg" alt="Dr Dermis livestream design" /></div>
+          <div class="phone phone--pink tilt-r reveal" data-lightbox><img src="assets/img/live-1.jpg" alt="Bio-essence livestream design" /></div>
         </div>
       </div>
     </section>
 
-    <!-- 02 SOCIAL MEDIA -->
-    <section class="work section grass" id="social">
-      <div class="work__head work__head--light reveal">
-        <span class="work__num">02</span>
-        <h2 class="script script--lg">Social Media</h2>
-        <div class="sticky sticky--yellow sticky--wide tilt-l">
-          <p class="hand">Managed social media visuals for Instagram, TikTok and LinkedIn, creating product-related content, promotional graphics and team activity updates to keep the brand's online presence active.</p>
-        </div>
-        <div class="reactions" aria-hidden="true"><span class="r r--heart">♥</span><span class="r r--comment">💬 1</span><span class="r r--like">👍</span></div>
+    <!-- ================= 02 SOCIAL ================= -->
+    <section class="chapter chapter--green" id="social">
+      <div class="chapter__head">
+        <span class="chapter__num">02</span>
+        <h2 class="chapter__title reveal">SOCIAL MEDIA</h2>
+        <p class="chapter__intro reveal">Social visuals for <strong>Instagram, TikTok &amp; LinkedIn</strong>: product content, promotional graphics and team activity updates that keep a brand's online presence alive.</p>
       </div>
-      <div class="social gingham-red">
-        <div class="phone phone--dark reveal" data-lightbox><img src="assets/img/sm-phone.jpg" alt="Avarai Instagram feed" /></div>
-        <figure class="post reveal" data-lightbox><img src="assets/img/sm-post1.jpg" alt="Avarai Luna Plus carousel slide: Smart. Sleek. Crystal-clear calls." /></figure>
-        <figure class="post reveal" data-lightbox><img src="assets/img/sm-post2.jpg" alt="Avarai Luna Plus carousel slide: Slim size. Big sound." /></figure>
+      <div class="social">
+        <div class="phone phone--black reveal" data-lightbox><img src="assets/img/sm-phone.jpg" alt="Avarai Instagram feed" /></div>
+        <figure class="post reveal" data-lightbox><img src="assets/img/sm-post1.jpg" alt="Avarai carousel slide 1" /></figure>
+        <figure class="post post--2 reveal" data-lightbox><img src="assets/img/sm-post2.jpg" alt="Avarai carousel slide 2" /></figure>
+        <div class="reacts" aria-hidden="true"><span class="rx rx--h">♥</span><span class="rx rx--c">💬 1</span><span class="rx rx--l">👍</span></div>
       </div>
     </section>
 
-    <!-- 03 BRANDING -->
-    <section class="work section cream" id="branding">
-      <div class="work__head reveal">
-        <span class="work__num">03</span>
-        <h2 class="script script--lg">Branding</h2>
-        <p class="work__sub">Graphic design for events &amp; corporate merch</p>
+    <!-- ================= 03 BRANDING ================= -->
+    <section class="chapter chapter--cream" id="branding">
+      <div class="chapter__head">
+        <span class="chapter__num">03</span>
+        <h2 class="chapter__title reveal">BRANDING</h2>
+        <p class="chapter__intro reveal">Event identities and corporate merch, from the first sticker to the booth wall.</p>
       </div>
 
-      <div class="project">
-        <div class="project__meta reveal">
-          <span class="tag tag--red">Event identity</span>
-          <h3>ClickAsia Social Commerce Fiesta 2026</h3>
-          <p>Playful sticker-pop identity rolled out across tote bags, lanyards, passports, photo props, booth backdrops and the venue entrance.</p>
+      <article class="case">
+        <div class="case__top">
+          <h3>ClickAsia <em class="serif">Social Commerce Fiesta</em> 2026</h3>
+          <ul><li>Event identity</li><li>Merch</li><li>Booth</li><li>Props</li></ul>
         </div>
         <div class="bento">
-          <figure class="bento__a reveal" data-lightbox><img src="assets/img/br-clickasia-tote.jpg" alt="ClickAsia tote bag" /></figure>
-          <figure class="bento__b reveal" data-lightbox><img src="assets/img/br-clickasia-lanyard.jpg" alt="ClickAsia lanyard and passport" /></figure>
-          <figure class="bento__c reveal" data-lightbox><img src="assets/img/br-clickasia-stickers.jpg" alt="ClickAsia photo booth props" /></figure>
-          <figure class="bento__d reveal" data-lightbox><img src="assets/img/br-booth.jpg" alt="ClickAsia x Haleon booth backdrop and entrance arch" /></figure>
+          <figure class="b1 reveal" data-lightbox><img src="assets/img/br-clickasia-tote.jpg" alt="ClickAsia tote bag" /></figure>
+          <figure class="b2 reveal" data-lightbox><img src="assets/img/br-clickasia-lanyard.jpg" alt="ClickAsia lanyard and passport" /></figure>
+          <figure class="b3 reveal" data-lightbox><img src="assets/img/br-clickasia-stickers.jpg" alt="ClickAsia photo props" /></figure>
+          <figure class="b4 reveal" data-lightbox><img src="assets/img/br-booth.jpg" alt="ClickAsia x Haleon booth and entrance" /></figure>
         </div>
-      </div>
+      </article>
 
-      <div class="project">
-        <div class="project__meta reveal">
-          <span class="tag tag--green">Corporate merch</span>
-          <h3>Avarai Technologies</h3>
-          <p>Clean black-and-green merch set: tote bag, pen, notebook and hand fan carrying the "Smart solutions for business &amp; education" message.</p>
+      <article class="case">
+        <div class="case__top">
+          <h3>Avarai <em class="serif">Technologies</em></h3>
+          <ul><li>Corporate merch</li><li>Tote</li><li>Notebook</li><li>Fan</li></ul>
         </div>
-        <figure class="wide reveal" data-lightbox><img src="assets/img/br-avarai.jpg" alt="Avarai Technologies merchandise set" /></figure>
-      </div>
+        <figure class="full reveal" data-lightbox><img src="assets/img/br-avarai.jpg" alt="Avarai Technologies merchandise" /></figure>
+      </article>
     </section>
 
-    <!-- 04 3D -->
-    <section class="work section night" id="3d">
-      <div class="work__head work__head--light reveal">
-        <span class="work__num">04</span>
-        <h2 class="script script--lg">3D Modelling</h2>
+    <!-- ================= 04 3D ================= -->
+    <section class="chapter chapter--ink" id="modelling">
+      <div class="chapter__head">
+        <span class="chapter__num">04</span>
+        <h2 class="chapter__title chapter__title--outline reveal">3D MODELLING</h2>
+        <p class="chapter__intro reveal">New 3D work is rendering right now. <em class="serif">Coming soon.</em></p>
       </div>
-      <div class="soon reveal">
-        <div class="soon__cube" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <p>New 3D pieces are being rendered.<br /><span class="hand">coming soon ✦</span></p>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="contact gingham" id="contact">
-      <div class="contact__card reveal">
-        <p class="hand">glad you're here!</p>
-        <h2>Let's create something <span class="script">cool</span> together.</h2>
-        <!-- TODO: tukar email & link di bawah kepada maklumat sebenar -->
-        <div class="contact__links">
-          <a class="btn" href="mailto:hello@example.com">Email me ✉</a>
-          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Behance</a>
-        </div>
-      </div>
-      <footer class="footer">
-        <span>© 2026 Faizah Fatin</span>
-        <span>Still learning, still creating ✦</span>
-        <a href="#top">Back to top ↑</a>
-      </footer>
+      <div class="cube" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div></div></div>
     </section>
   </main>
 
-  <!-- Lightbox -->
+  <!-- ================= CONTACT ================= -->
+  <footer class="contact" id="contact">
+    <p class="label">( Glad you're here )</p>
+    <h2 class="contact__big">LET'S CREATE <em class="serif">something</em> COOL TOGETHER</h2>
+    <!-- TODO: tukar email & pautan di bawah kepada maklumat sebenar -->
+    <div class="contact__links">
+      <a href="mailto:hello@example.com" class="pill pill--ink">Email me ↗</a>
+      <a href="#" class="pill" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="#" class="pill" target="_blank" rel="noopener">Behance ↗</a>
+    </div>
+    <div class="contact__foot">
+      <span>© 2026 Faizah Fatin</span>
+      <span>Still learning, still creating ✦</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox__close" aria-label="Close">×</button>
     <img alt="" />
