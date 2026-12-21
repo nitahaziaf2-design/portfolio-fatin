@@ -1,0 +1,27 @@
+# Faizah Fatin — Portfolio 2026
+
+Laman portfolio satu muka (HTML + CSS + JS biasa, tiada build) berdasarkan draft portfolio Fatin.
+Tema: *picnic scrapbook* (gingham kuning, rumput, polaroid, sticky note) digabung dengan susun atur moden gaya bento.
+
+## Struktur
+
+```
+index.html        laman utama
+style.css         semua gaya
+script.js         animasi scroll + lightbox gambar
+assets/img/       gambar hasil kerja (dipotong daripada artboard draft)
+draft/            fail draft asal (Artboard 1–16 .png)
+```
+
+## Buka secara lokal
+
+Klik dua kali `index.html`, atau jalankan `python3 -m http.server` dan buka http://localhost:8000.
+
+## Online (GitHub Pages)
+
+Settings → Pages → Source: *Deploy from a branch* → pilih branch & folder `/ (root)` → Save.
+
+## Perlu dikemas kini
+
+- Email, LinkedIn & Behance dalam bahagian **Contact** (`index.html`, cari `TODO`).
+- Bahagian **04 3D Modelling** masih "coming soon" kerana draft belum ada kerja 3D.
