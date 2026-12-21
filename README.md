@@ -6,7 +6,8 @@ Tema: *picnic scrapbook* (gingham kuning, rumput, polaroid, sticky note) digabun
 ## Struktur
 
 ```
-index.html        laman utama
+index.html        laman utama (design 1: grid kelabu, tajuk hitam)
+design-2/         design 2 (kertas grid krim, tulisan biru periwinkle)
 style.css         semua gaya
 script.js         animasi scroll + lightbox gambar
 assets/img/       gambar hasil kerja (dipotong daripada artboard draft)
